@@ -1,0 +1,28 @@
+---
+import Button from '../ui/Button.astro';
+---
+
+<section class="bg-masa-green text-white relative overflow-hidden">
+  <!-- Decorative Mexican flag color bars -->
+  <div class="absolute left-0 top-0 bottom-0 w-2 bg-masa-green"></div>
+  <div class="absolute right-0 top-0 bottom-0 w-2 bg-masa-red"></div>
+
+  <div class="max-w-6xl mx-auto px-4 py-20 md:py-28 text-center">
+    <div class="flex justify-center mb-6">
+      <img src="/masa-logo.png" alt="MASA UF Logo" class="h-24 w-auto drop-shadow-lg" />
+    </div>
+    <h1 class="text-4xl md:text-5xl lg:text-6xl font-heading font-extrabold leading-tight">
+      Mexican American Student
+      <span class="block text-masa-gold">Association at UF</span>
+    </h1>
+    <p class="mt-6 text-lg md:text-xl text-white/80 max-w-2xl mx-auto">
+      Building community, celebrating culture, and empowering students at the University of Florida. Join 200+ members making an impact.
+    </p>
+    <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
+      <Button href="/contact" variant="primary" size="lg">Join MASA</Button>
+      <Button href="/events" variant="outline" size="lg">
+        <span class="text-white border-white hover:bg-white hover:text-masa-blue">Upcoming Events</span>
+      </Button>
+    </div>
+  </div>
+</section>

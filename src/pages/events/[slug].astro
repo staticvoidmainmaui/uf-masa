@@ -1,0 +1,73 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Button from '../../components/ui/Button.astro';
+import { getAllEvents, getEventBySlug } from '../../utils/content';
+import { formatDate, formatTime } from '../../utils/dates';
+
+export function getStaticPaths() {
+  const events = getAllEvents();
+  return events.map((event) => ({
+    params: { slug: event.slug },
+  }));
+}
+
+const { slug } = Astro.params;
+const event = getEventBySlug(slug!);
+
+if (!event) {
+  return Astro.redirect('/404');
+}
+
+const date = formatDate(event.date);
+const startTime = formatTime(event.date);
+const endTime = event.endDate ? formatTime(event.endDate) : null;
+---
+
+<BaseLayout title={event.title} description={event.description}>
+  <article class="py-16">
+    <div class="max-w-3xl mx-auto px-4">
+      <Button href="/events" variant="outline" size="sm">&larr; All Events</Button>
+
+      <div class="mt-6">
+        {event.image && (
+          <img
+            src={event.image}
+            alt={event.title}
+            class="w-full h-64 object-cover rounded-xl mb-8"
+            loading="lazy"
+          />
+        )}
+
+        <h1 class="text-3xl md:text-4xl font-heading font-bold text-masa-gray-900">
+          {event.title}
+        </h1>
+
+        <div class="mt-4 flex flex-col gap-2 text-masa-gray-500">
+          <p>
+            <span class="font-medium text-masa-gray-700">Date:</span> {date}
+          </p>
+          <p>
+            <span class="font-medium text-masa-gray-700">Time:</span> {startTime}{endTime && ` – ${endTime}`}
+          </p>
+          <p>
+            <span class="font-medium text-masa-gray-700">Location:</span> {event.location}
+          </p>
+        </div>
+
+        {event.tags && event.tags.length > 0 && (
+          <div class="mt-4 flex flex-wrap gap-2">
+            {event.tags.map((tag) => (
+              <span class="inline-block px-3 py-1 text-sm font-medium bg-masa-gray-100 text-masa-gray-700 rounded-full">
+                {tag}
+              </span>
+            ))}
+          </div>
+        )}
+
+        <div class="mt-8 prose prose-lg max-w-none text-masa-gray-700">
+          <p>{event.description}</p>
+        </div>
+      </div>
+    </div>
+  </article>
+</BaseLayout>

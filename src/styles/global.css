@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  /* MASA UF Brand Colors */
+  --color-masa-blue: #003087;
+  --color-masa-blue-light: #1a4fa0;
+  --color-masa-blue-dark: #001f5c;
+  --color-masa-gold: #f2a900;
+  --color-masa-gold-light: #ffc233;
+  --color-masa-gold-dark: #c98a00;
+  /* Mexican Flag Colors */
+  --color-masa-green: #006847;
+  --color-masa-green-light: #00875f;
+  --color-masa-green-dark: #004d34;
+  --color-masa-red: #ce1126;
+  --color-masa-red-light: #e8283f;
+  --color-masa-red-dark: #a00d1e;
+  --color-masa-white: #ffffff;
+  --color-masa-gray-50: #f9fafb;
+  --color-masa-gray-100: #f3f4f6;
+  --color-masa-gray-200: #e5e7eb;
+  --color-masa-gray-300: #d1d5db;
+  --color-masa-gray-500: #6b7280;
+  --color-masa-gray-700: #374151;
+  --color-masa-gray-900: #111827;
+
+  /* Font families */
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-heading: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Base resets */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-masa-gray-900);
+  background-color: var(--color-masa-white);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Focus styles for accessibility */
+:focus-visible {
+  outline: 2px solid var(--color-masa-blue);
+  outline-offset: 2px;
+}

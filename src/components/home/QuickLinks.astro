@@ -1,0 +1,41 @@
+---
+const links = [
+  {
+    title: 'About Us',
+    description: 'Learn about our mission, history, and executive board.',
+    href: '/about',
+    icon: '&#x1F4DA;',
+  },
+  {
+    title: 'Events',
+    description: 'Check out upcoming meetings, socials, and cultural events.',
+    href: '/events',
+    icon: '&#x1F4C5;',
+  },
+  {
+    title: 'Get Involved',
+    description: 'Join MASA or reach out to learn more about membership.',
+    href: '/contact',
+    icon: '&#x1F91D;',
+  },
+];
+---
+
+<section class="py-16 bg-masa-gray-50">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      {links.map((link) => (
+        <a
+          href={link.href}
+          class="group block bg-white rounded-xl p-6 shadow-sm border border-masa-gray-200 hover:shadow-md hover:border-masa-blue/20 transition-all"
+        >
+          <div class="text-3xl mb-3" set:html={link.icon} />
+          <h3 class="font-heading font-semibold text-lg text-masa-gray-900 group-hover:text-masa-blue transition-colors">
+            {link.title}
+          </h3>
+          <p class="mt-2 text-sm text-masa-gray-500">{link.description}</p>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>

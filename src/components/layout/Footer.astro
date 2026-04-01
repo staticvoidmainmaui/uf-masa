@@ -1,0 +1,57 @@
+---
+const year = new Date().getFullYear();
+---
+
+<footer class="bg-masa-gray-900 text-white mt-auto">
+  <div class="max-w-6xl mx-auto px-4 py-12">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <!-- Brand -->
+      <div>
+        <div class="flex items-center gap-3 mb-2">
+          <img src="/masa-logo.png" alt="MASA UF Logo" class="h-12 w-auto" />
+          <p class="font-heading font-bold text-lg">
+            MASA <span class="text-masa-gold">UF</span>
+          </p>
+        </div>
+        <p class="mt-2 text-masa-gray-300 text-sm">
+          Mexican American Student Association at the University of Florida. Building community, celebrating culture.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h3 class="font-semibold text-sm uppercase tracking-wider text-masa-gray-300 mb-3">Quick Links</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="/" class="text-masa-gray-300 hover:text-white transition-colors">Home</a></li>
+          <li><a href="/about" class="text-masa-gray-300 hover:text-white transition-colors">About</a></li>
+          <li><a href="/events" class="text-masa-gray-300 hover:text-white transition-colors">Events</a></li>
+          <li><a href="/contact" class="text-masa-gray-300 hover:text-white transition-colors">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Social / Contact -->
+      <div>
+        <h3 class="font-semibold text-sm uppercase tracking-wider text-masa-gray-300 mb-3">Connect</h3>
+        <ul class="space-y-2 text-sm">
+          <li>
+            <a href="mailto:masa@ufl.edu" class="text-masa-gray-300 hover:text-white transition-colors">
+              masa@ufl.edu
+            </a>
+          </li>
+          <li>
+            <a href="https://instagram.com/masaatuf" target="_blank" rel="noopener noreferrer" class="text-masa-gray-300 hover:text-white transition-colors">
+              Instagram
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-8 pt-8 border-t border-masa-gray-700 text-center text-sm text-masa-gray-500">
+      <p>&copy; {year} MASA UF. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Mexican flag stripe at bottom -->
+<div class="h-1.5 w-full" style="background: linear-gradient(to right, #006847 33.33%, #ffffff 33.33%, #ffffff 66.66%, #ce1126 66.66%)"></div>

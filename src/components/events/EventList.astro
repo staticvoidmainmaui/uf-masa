@@ -1,0 +1,21 @@
+---
+import type { Event } from '../../types/event';
+import EventCard from './EventCard.astro';
+
+interface Props {
+  events: Event[];
+  emptyMessage?: string;
+}
+
+const { events, emptyMessage = 'No events found.' } = Astro.props;
+---
+
+{events.length > 0 ? (
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+    {events.map((event) => (
+      <EventCard event={event} />
+    ))}
+  </div>
+) : (
+  <p class="text-center text-masa-gray-500 py-8">{emptyMessage}</p>
+)}

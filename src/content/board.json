@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Fabian Estrada",
+    "role": "President",
+    "image": "/fabian-estrada.jpg",
+    "bio": "President of MASA UF, passionate about building community and celebrating Mexican-American culture at the University of Florida.",
+    "linkedin": "https://linkedin.com/in/example"
+  },
+  {
+    "name": "Board Member Name",
+    "role": "Vice President",
+    "bio": "Senior studying Business Administration with a focus on leadership and event planning."
+  },
+  {
+    "name": "Board Member Name",
+    "role": "Treasurer",
+    "bio": "Sophomore in Finance. Manages MASA's budget and fundraising efforts."
+  },
+  {
+    "name": "Board Member Name",
+    "role": "Secretary",
+    "bio": "Junior in Communications. Handles meeting minutes and internal communications."
+  },
+  {
+    "name": "Board Member Name",
+    "role": "Events Coordinator",
+    "bio": "Senior in Hospitality Management. Plans and executes all MASA events."
+  },
+  {
+    "name": "Board Member Name",
+    "role": "Marketing Director",
+    "bio": "Junior in Digital Marketing. Manages social media and outreach campaigns."
+  }
+]

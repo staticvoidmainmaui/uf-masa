@@ -1,0 +1,34 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import EventList from '../../components/events/EventList.astro';
+import SectionHeading from '../../components/ui/SectionHeading.astro';
+import { getUpcomingEvents, getAllEvents } from '../../utils/content';
+import { isPast } from '../../utils/dates';
+
+const upcoming = getUpcomingEvents();
+const past = getAllEvents().filter((e) => isPast(e.date));
+---
+
+<BaseLayout title="Events" description="Browse upcoming and past MASA UF events. Socials, cultural nights, networking, and more.">
+  <section class="py-16">
+    <div class="max-w-6xl mx-auto px-4">
+      <SectionHeading
+        title="Upcoming Events"
+        subtitle="Here's what's coming up at MASA."
+      />
+      <EventList events={upcoming} emptyMessage="No upcoming events right now. Check back soon!" />
+    </div>
+  </section>
+
+  {past.length > 0 && (
+    <section class="py-16 bg-masa-gray-50">
+      <div class="max-w-6xl mx-auto px-4">
+        <SectionHeading
+          title="Past Events"
+          subtitle="A look back at what we've done."
+        />
+        <EventList events={past} />
+      </div>
+    </section>
+  )}
+</BaseLayout>

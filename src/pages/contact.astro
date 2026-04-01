@@ -1,0 +1,54 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SectionHeading from '../components/ui/SectionHeading.astro';
+import ContactForm from '../components/contact/ContactForm.astro';
+---
+
+<BaseLayout title="Contact" description="Get in touch with MASA UF. Join our organization or send us a message.">
+  <section class="py-16">
+    <div class="max-w-6xl mx-auto px-4">
+      <SectionHeading
+        title="Get In Touch"
+        subtitle="Have a question or want to join MASA? We'd love to hear from you."
+      />
+
+      <!-- President Contact Card -->
+      <div class="max-w-sm mx-auto mb-12 bg-white rounded-xl shadow-md overflow-hidden border border-masa-gray-200">
+        <div class="h-1.5" style="background: linear-gradient(to right, #006847 33.33%, #ffffff 33.33%, #ffffff 66.66%, #ce1126 66.66%)"></div>
+        <div class="p-6 flex flex-col items-center text-center">
+          <img
+            src="/fabian-estrada.jpg"
+            alt="Fabian Estrada - MASA UF President"
+            class="w-28 h-28 rounded-full object-cover object-top border-4 border-masa-blue shadow"
+          />
+          <h3 class="mt-4 font-heading font-bold text-masa-gray-900 text-lg">Fabian Estrada</h3>
+          <p class="text-masa-blue font-medium text-sm">President, MASA UF</p>
+          <a href="mailto:masa@ufl.edu" class="mt-3 text-sm text-masa-blue hover:text-masa-blue-light transition-colors">
+            masa@ufl.edu
+          </a>
+        </div>
+      </div>
+
+      <ContactForm />
+
+      <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8 max-w-3xl mx-auto text-center">
+        <div>
+          <h3 class="font-semibold text-masa-gray-900">Email</h3>
+          <a href="mailto:masa@ufl.edu" class="text-masa-blue hover:text-masa-blue-light transition-colors text-sm">
+            masa@ufl.edu
+          </a>
+        </div>
+        <div>
+          <h3 class="font-semibold text-masa-gray-900">Instagram</h3>
+          <a href="https://instagram.com/masaatuf" target="_blank" rel="noopener noreferrer" class="text-masa-blue hover:text-masa-blue-light transition-colors text-sm">
+            @masaatuf
+          </a>
+        </div>
+        <div>
+          <h3 class="font-semibold text-masa-gray-900">Location</h3>
+          <p class="text-sm text-masa-gray-500">University of Florida<br />Gainesville, FL</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

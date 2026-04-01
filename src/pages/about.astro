@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Mission from '../components/about/Mission.astro';
+import BoardCard from '../components/about/BoardCard.astro';
+import SectionHeading from '../components/ui/SectionHeading.astro';
+import { getBoardMembers } from '../utils/content';
+
+const boardMembers = getBoardMembers();
+---
+
+<BaseLayout title="About" description="Learn about MASA UF's mission, values, and executive board members.">
+  <Mission />
+
+  <section class="py-16 bg-masa-gray-50">
+    <div class="max-w-6xl mx-auto px-4">
+      <SectionHeading
+        title="Executive Board"
+        subtitle="Meet the team leading MASA forward."
+      />
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        {boardMembers.map((member) => (
+          <BoardCard member={member} />
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

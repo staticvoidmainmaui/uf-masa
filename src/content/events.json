@@ -1,0 +1,39 @@
+[
+  {
+    "slug": "welcome-back-spring-2026",
+    "title": "Welcome Back: Spring 2026 Kickoff",
+    "date": "2026-02-10T18:00:00",
+    "endDate": "2026-02-10T20:00:00",
+    "location": "Reitz Union, Room 2365",
+    "description": "Join us for our spring semester kickoff! Meet fellow MASA members, learn about upcoming events, and enjoy free food. Open to all UF students.",
+    "tags": ["social", "general-body"]
+  },
+  {
+    "slug": "cultural-night-2026",
+    "title": "MASA Cultural Night 2026",
+    "date": "2026-03-15T19:00:00",
+    "endDate": "2026-03-15T22:00:00",
+    "location": "Phillips Center for the Performing Arts",
+    "description": "Our flagship annual event celebrating Mexican-American culture through performances, food, and community. Don't miss it!",
+    "image": "/images/cultural-night.jpg",
+    "tags": ["cultural", "flagship"]
+  },
+  {
+    "slug": "study-night-midterms",
+    "title": "Midterm Study Night",
+    "date": "2026-02-25T19:00:00",
+    "endDate": "2026-02-25T23:00:00",
+    "location": "Library West, Group Study Room 3",
+    "description": "Grab your textbooks and join us for a group study session. Snacks and coffee provided. All majors welcome.",
+    "tags": ["academic"]
+  },
+  {
+    "slug": "networking-mixer-spring",
+    "title": "Professional Networking Mixer",
+    "date": "2026-03-05T17:30:00",
+    "endDate": "2026-03-05T19:30:00",
+    "location": "Heavener Hall, Room 120",
+    "description": "Connect with MASA alumni and local professionals. Business casual attire recommended. Bring your resume!",
+    "tags": ["professional", "networking"]
+  }
+]

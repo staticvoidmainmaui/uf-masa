@@ -1,28 +1,22 @@
 {
-	"main": "dist/_worker.js/index.js",
-	"name": "uf-masa",
+  // Cloudflare Workers config — Static Assets deployment.
+  //
+  // This project currently has `output: 'static'` in astro.config.mjs, so
+  // Astro emits plain HTML/CSS/JS to ./dist and there is no worker script
+  // to run. We deploy those files via Cloudflare's Workers Static Assets
+  // feature, which serves them from the edge for free.
+  //
+  // When the project later migrates to SSR (output: 'server' or 'hybrid'),
+  // merge in the fields from wrangler.jsonc.template (main entrypoint,
+  // compatibility_flags, D1 binding, etc). See
+  // .claude/docs/workers_pointer_configuration.md for the migration steps.
+
+  "name": "uf-masa",
   "compatibility_date": "2026-02-03",
-  "compatibility_flags": [
-    "nodejs_compat",
-    "global_fetch_strictly_public"
-  ],
-	"assets": {
-		"binding": "ASSETS",
-		"directory": "./dist"
-	},
-	"observability": {
+  "assets": {
+    "directory": "./dist"
+  },
+  "observability": {
     "enabled": true
   }
-
-  // D1 Database — uncomment when ready to migrate from JSON to D1
-  // "d1_databases": [
-  //   {
-  //     "binding": "DB",
-  //     "database_name": "masa-uf-db",
-  //     "database_id": "<your-d1-database-id>"
-  //   }
-  // ]
-
-  // Environment variables — set via `wrangler secret put`
-  // JWT_SECRET: used for auth token verification
 }
